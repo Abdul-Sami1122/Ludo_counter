@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ludo Winner Counter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Ludo Winner Counter 🎲</h1>
+    <div class="counter-container">
+      <div class="team" id="teamA">
+        <input type="text" class="team-name" id="teamAName" value="Team A" />
+        <p class="score" id="teamAScore">0</p>
+        <div class="buttons">
+          <button class="btn increment" data-team="A">+</button>
+          <button class="btn decrement" data-team="A">-</button>
+        </div>
+      </div>
+      <div class="team" id="teamB">
+        <input type="text" class="team-name" id="teamBName" value="Team B" />
+        <p class="score" id="teamBScore">0</p>
+        <div class="buttons">
+          <button class="btn increment" data-team="B">+</button>
+          <button class="btn decrement" data-team="B">-</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
